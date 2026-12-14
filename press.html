@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REHUMAN — Press kit</title>
-<meta name="description" content="Humanity is gone. The robots stayed. Dig up what people left behind — and build a human again.">
+<title>REHUMAN — press kit</title>
+<meta name="description" content="Humans are gone. A small robot digs up what we left behind and tries to build a person again.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="REHUMAN">
 <meta property="og:title" content="REHUMAN — a digging game for Mac">
-<meta property="og:description" content="Humanity is gone. The robots stayed. Dig up what people left behind — and build a human again.">
+<meta property="og:description" content="Humans are gone. A small robot digs up what we left behind and tries to build a person again.">
 <meta property="og:url" content="https://dmitriybagrov92.github.io/rehuman-site/press.html">
 <meta property="og:image" content="https://dmitriybagrov92.github.io/rehuman-site/press/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -16,82 +16,125 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
-:root { color-scheme: dark; --bg: #05090f; --panel: #0b1420; --line: #16324a; --text: #d6e6f2; --dim: #7f9bb3;
-        --accent: #3fd0ff; }
+@font-face { font-family: "Chakra Petch"; src: url("press/fonts/ChakraPetch-SemiBold.ttf") format("truetype");
+             font-weight: 600; font-display: swap; }
+:root { --sky: #d9e7ef; --ink: #1e1914; --turf: #6b8a3d; --soil: #43301f; --clay: #7b4f2e; --rock: #3a3632;
+        --crust: #1f1915; --paper: #efe7dc; --robot: #f1c232; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont,
-       "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Noto Sans SC", sans-serif; }
-main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
-header img { width: 72px; height: 72px; border-radius: 16px; }
-h1 { margin: 0; font: 600 26px/1.2 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.04em; }
-h1 small { display: block; color: var(--dim); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
-nav { margin: 20px 0 28px; display: flex; flex-wrap: wrap; gap: 6px; }
-nav a { color: var(--accent); text-decoration: none; border: 1px solid var(--line); padding: 2px 10px;
-        font: 13px/1.8 ui-monospace, Menlo, monospace; }
-nav a:hover { background: var(--panel); }
-section { border-top: 1px solid var(--line); padding: 8px 0 4px; }
-h2 { font: 600 15px/1.4 ui-monospace, Menlo, monospace; color: var(--accent); letter-spacing: 0.08em;
-     text-transform: uppercase; margin: 18px 0 6px; }
-a { color: var(--accent); }
-code { font: 13px ui-monospace, Menlo, monospace; background: var(--panel); padding: 1px 5px; word-break: break-all; }
-ul { padding-left: 20px; }
-footer { margin-top: 40px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 12px; }
-footer a { margin-right: 14px; }
-
-main.wide { max-width: 980px; }
-.tagline { font-size: 19px; margin: 6px 0 0; }
-.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; margin: 10px 0; }
-.shots figure { margin: 0; }
-.shots img, video { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
-figcaption { color: var(--dim); font-size: 13px; margin-top: 4px; }
+body { margin: 0; background: var(--crust); color: var(--ink);
+       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.band { position: relative; padding: 56px 0 72px; }
+.band::before { content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px; background: inherit; }
+.sky { background: var(--sky); padding-top: 36px; }
+.sky::before { display: none; }
+.soil { background: var(--soil); color: var(--paper); border-top: 7px solid var(--turf); }
+.soil::before { background: var(--turf); top: -27px; height: 21px; clip-path: polygon(0 100%, 0.0% 8%, 3.2% 45%, 4.7% 55%, 4.8% 88%, 5.6% 82%, 6.7% 86%, 6.8% 28%, 6.8% 42%, 6.9% 36%, 7.2% 88%, 7.8% 96%, 8.1% 15%, 9.9% 18%, 12.5% 23%, 12.5% 23%, 12.6% 48%, 13.1% 59%, 13.7% 26%, 15.1% 0%, 15.8% 42%, 15.9% 37%, 17.5% 57%, 18.7% 95%, 21.2% 69%, 22.9% 52%, 24.9% 62%, 25.3% 68%, 28.9% 5%, 29.2% 90%, 29.4% 78%, 30.4% 87%, 31.2% 80%, 31.7% 39%, 31.8% 40%, 32.7% 10%, 36.8% 63%, 37.5% 6%, 38.8% 7%, 39.3% 21%, 39.9% 16%, 42.0% 34%, 42.6% 5%, 42.9% 0%, 43.5% 15%, 45.4% 10%, 45.7% 36%, 46.2% 3%, 47.5% 87%, 48.9% 61%, 50.7% 15%, 52.5% 25%, 53.5% 35%, 54.7% 36%, 57.2% 12%, 57.3% 85%, 57.6% 99%, 57.8% 47%, 58.0% 48%, 58.4% 9%, 59.2% 10%, 62.5% 34%, 63.6% 26%, 64.4% 83%, 64.8% 16%, 66.1% 2%, 66.5% 95%, 66.5% 53%, 67.7% 15%, 69.1% 54%, 69.5% 3%, 69.7% 53%, 72.5% 98%, 75.2% 86%, 75.9% 70%, 76.3% 26%, 78.8% 37%, 81.0% 17%, 81.5% 77%, 82.0% 53%, 83.3% 78%, 85.1% 33%, 86.4% 22%, 86.8% 81%, 86.8% 98%, 93.6% 85%, 93.9% 81%, 96.7% 82%, 97.1% 74%, 98.3% 23%, 100.0% 52%, 100% 100%); }
+.clay { background: var(--clay); color: var(--paper); }
+.clay::before { clip-path: polygon(0 100%, 0.0% 48%, 19.1% 53%, 45.3% 61%, 46.6% 29%, 50.8% 39%, 55.9% 29%, 58.6% 61%, 91.6% 56%, 100.0% 27%, 100% 100%); }
+.rock { background: var(--rock); color: var(--paper); }
+.rock::before { clip-path: polygon(0 100%, 0.0% 2%, 9.2% 7%, 13.8% 60%, 19.8% 36%, 22.7% 44%, 42.5% 62%, 44.6% 31%, 45.6% 5%, 52.9% 67%, 59.0% 50%, 88.5% 56%, 91.6% 53%, 94.0% 83%, 100.0% 31%, 100% 100%); }
+.crust { background: var(--crust); color: var(--paper); padding-bottom: 40px; }
+.crust::before { clip-path: polygon(0 100%, 0.0% 35%, 2.2% 40%, 12.0% 64%, 14.6% 37%, 39.5% 63%, 68.0% 60%, 100.0% 36%, 100% 100%); }
+h1, h2, .button { font-family: "Chakra Petch", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+                  font-weight: 600; }
+.title { display: flex; align-items: center; gap: 18px; }
+.title img { width: 64px; height: 64px; border-radius: 14px; }
+h1 { margin: 0; font-size: clamp(56px, 11vw, 132px); line-height: 0.9; letter-spacing: -0.01em; }
+.lede { font-size: clamp(19px, 2.4vw, 24px); line-height: 1.4; max-width: 34em; margin: 14px 0 28px; }
+.trailer video { width: 100%; height: auto; display: block; background: var(--ink);
+                 box-shadow: 0 0 0 1px rgba(30, 25, 20, 0.25); }
+.release { margin: 14px 0 0; }
+h2 { font-size: 30px; line-height: 1.15; margin: 0 0 20px; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.shots a { display: block; }
+.shots .wide { grid-column: 1 / -1; }
+.shots img { width: 100%; height: auto; display: block; }
+.note { margin: 14px 0 0; opacity: 0.8; font-size: 15px; }
+.two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; }
+.two p, .narrow p { max-width: 36em; }
+dl { margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0 0 12px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.sky a { color: var(--ink); }
+.downloads { list-style: none; padding: 0; margin: 0 0 32px; }
+.downloads li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 14px; }
+.button { display: inline-block; background: var(--robot); color: var(--crust); text-decoration: none;
+          padding: 10px 18px; font-size: 18px; border-radius: 4px; }
+.button:hover { background: #f6d35d; }
+a:focus-visible { outline: 3px solid var(--robot); outline-offset: 3px; }
+footer { margin-top: 40px; font-size: 15px; opacity: 0.85; }
+footer a { margin-right: 18px; }
+@media (max-width: 760px) {
+  .shots, .two { grid-template-columns: 1fr; gap: 14px; }
+  .two { gap: 8px; }
+  .band { padding: 44px 0 56px; }
+}
 </style>
 </head>
 <body>
-<main class="wide">
-<header><img src="icon.png" alt="REHUMAN app icon"><h1>REHUMAN<small>Press kit</small></h1></header>
-<p class="tagline">Humanity is gone. The robots stayed. Dig up what people left behind — and build a human again.</p>
-<nav><a href="#facts">Facts</a><a href="#trailer">Trailer</a><a href="#screenshots">Screenshots</a><a href="#creators">For creators</a><a href="#downloads">Downloads</a></nav>
-<section id="facts">
-<h2>Facts</h2>
-<ul><li><strong>Developer:</strong> an independent solo developer from Ukraine</li><li><strong>Release:</strong> December 2026, on the Mac App Store</li><li><strong>Platform:</strong> Mac — macOS 12 Monterey or later, Apple silicon and Intel</li><li><strong>Price:</strong> $9.99 (or the local equivalent). No ads, no in-app purchases, no tracking, no account.</li><li><strong>Languages:</strong> English, Deutsch, Français, Español, Português (Brasil), Русский, 简体中文</li><li><strong>Controls:</strong> keyboard and mouse, or a game controller</li><li><strong>Size:</strong> about 1.1 GB to download, 2.5 GB installed</li><li><strong>Genre:</strong> a first-person digging sandbox with real physics and a story</li><li><strong>Website:</strong> <a href="https://dmitriybagrov92.github.io/rehuman-site/">dmitriybagrov92.github.io/rehuman-site</a></li><li><strong>Contact:</strong> <a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a></li></ul>
-</section>
-<section id="about">
-<h2>About</h2>
-<p>Earth, the far future. The people are gone; the robots stayed. Their one mission: bring the human species back.</p>
-<p>You are a small worker robot at the edge of a gleaming robot city. Under its lawn lies the age of humans, layer after layer. Dig. Find what they left: DNA, body parts and a great deal of baffling junk, each with the robots' own field notes. Sell what's useless, upgrade your tools, go deeper — and piece together Human v0.1 in the Rebuild Lab.</p>
-<p>REHUMAN began as a game made for the developer's son. Now it is out for everyone.</p>
-</section>
-<section id="trailer">
-<h2>Trailer</h2>
-<video controls preload="none" poster="press/poster.jpg" width="1920" height="1080" src="press/REHUMAN_preview.mp4"></video>
-</section>
-<section id="features">
-<h2>Features</h2>
-<ul><li><strong>Ground that behaves.</strong> Smooth, fully diggable ground from turf and clay down to the ancient crust. It crumbles and settles — dig under yourself and the shaft comes down.</li><li><strong>Water, smoke and dust are simulations, not effects.</strong> Groundwater bursts in, rain fills the pit and pours over its edge, smoke and dust drift and pool like a real gas.</li><li><strong>59 kinds of finds, about 460 buried in every world.</strong> Rubber ducks, crypto wallets whose passwords died with their owners, a phone with 99,999 unread notifications. The deeper, the rarer.</li><li><strong>Six absurd theories of why humanity died out.</strong> Collect the evidence in the Extinction Archive.</li><li><strong>Tools with tiers.</strong> Shovels, drills, lasers, explosives, pumps, ladders, lamps, a glue gun and a flamethrower.</li><li><strong>A living sky.</strong> Days and nights, storms, morning mist — and an orbital station that eclipses the sun.</li><li><strong>Seen through a robot's eyes.</strong> The whole interface is the robot's machine vision; when the robot breaks down, you watch its vision fail.</li></ul>
-</section>
-<section id="screenshots">
+<header class="band sky">
+<div class="wrap">
+<div class="title"><img src="icon.png" alt="" width="64" height="64"><h1>REHUMAN</h1></div>
+<p class="lede">Humans are gone. A small robot digs up what we left behind and tries to build a person again.</p>
+<div class="trailer"><video controls preload="metadata" playsinline poster="press/poster.jpg" width="1920" height="1080">
+<source src="press/REHUMAN_preview.mp4" type="video/mp4"></video></div>
+<p class="release">A digging game for Mac, coming to the Mac App Store in December 2026.</p>
+</div>
+</header>
+<main>
+<section class="band soil" id="screenshots">
+<div class="wrap">
 <h2>Screenshots</h2>
-<div class="shots"><figure><a href="press/01_dig_here.jpg"><img src="press/01_dig_here_1280.jpg" alt="The first mark: dig here" width="1280" height="800" loading="lazy"></a><figcaption>The first mark: dig here</figcaption></figure>
-<figure><a href="press/02_blast.jpg"><img src="press/02_blast_1280.jpg" alt="A blast throws clods, rock and smoke" width="1280" height="800" loading="lazy"></a><figcaption>A blast throws clods, rock and smoke</figcaption></figure>
-<figure><a href="press/03_rebuild_lab.jpg"><img src="press/03_rebuild_lab_1280.jpg" alt="The Rebuild Lab puts Human v0.1 together" width="1280" height="800" loading="lazy"></a><figcaption>The Rebuild Lab puts Human v0.1 together</figcaption></figure>
-<figure><a href="press/04_night_city.jpg"><img src="press/04_night_city_1280.jpg" alt="The robot city at night" width="1280" height="800" loading="lazy"></a><figcaption>The robot city at night</figcaption></figure>
-<figure><a href="press/05_water.jpg"><img src="press/05_water_1280.jpg" alt="Groundwater fills the pit" width="1280" height="800" loading="lazy"></a><figcaption>Groundwater fills the pit</figcaption></figure>
-<figure><a href="press/06_fabricator.jpg"><img src="press/06_fabricator_1280.jpg" alt="The Fabricator: tools and their tiers" width="1280" height="800" loading="lazy"></a><figcaption>The Fabricator: tools and their tiers</figcaption></figure>
-<figure><a href="press/07_archive.jpg"><img src="press/07_archive_1280.jpg" alt="The Extinction Archive: six theories" width="1280" height="800" loading="lazy"></a><figcaption>The Extinction Archive: six theories</figcaption></figure>
-<figure><a href="press/08_base.jpg"><img src="press/08_base_1280.jpg" alt="The base at the edge of the dig" width="1280" height="800" loading="lazy"></a><figcaption>The base at the edge of the dig</figcaption></figure></div><p>Real captures of the game, 2880 × 1800. Click a picture for the full size.</p>
+<div class="shots">
+<a href="press/01_dig_here.jpg" class="wide"><img src="press/01_dig_here_1280.jpg" alt="The first mark: dig here" width="1280" height="800"></a>
+<a href="press/02_blast.jpg"><img src="press/02_blast_1280.jpg" alt="A blast throws clods, rock and smoke" width="1280" height="800" loading="lazy"></a>
+<a href="press/03_rebuild_lab.jpg"><img src="press/03_rebuild_lab_1280.jpg" alt="The Rebuild Lab puts Human v0.1 together" width="1280" height="800" loading="lazy"></a>
+<a href="press/04_night_city.jpg"><img src="press/04_night_city_1280.jpg" alt="The robot city at night" width="1280" height="800" loading="lazy"></a>
+<a href="press/05_water.jpg"><img src="press/05_water_1280.jpg" alt="Groundwater fills the pit" width="1280" height="800" loading="lazy"></a>
+<a href="press/06_fabricator.jpg"><img src="press/06_fabricator_1280.jpg" alt="The Fabricator: tools and their tiers" width="1280" height="800" loading="lazy"></a>
+<a href="press/07_archive.jpg"><img src="press/07_archive_1280.jpg" alt="The Extinction Archive: six theories" width="1280" height="800" loading="lazy"></a>
+<a href="press/08_base.jpg" class="wide"><img src="press/08_base_1280.jpg" alt="The base at the edge of the dig" width="1280" height="800" loading="lazy"></a>
+</div>
+<p class="note">Click a picture for the full size, 2880 × 1800. Everything is captured from the game.</p>
+</div>
 </section>
-<section id="creators">
-<h2>For creators</h2>
-<ul><li><strong>Stream it and monetize your videos freely.</strong> Every sound and all the music are synthesized by the game's own code: no licensed tracks, no copyright claims.</li><li><strong>Controls:</strong> WASD and the mouse — click to dig, right-click for a tool's second action, Space to jump, E to interact, Q for the radar, G to empty the hopper at the dump body on the base, 1–7 or the mouse wheel for tools, R for a tool's tier, Tab for the journal, Esc for the menu. A game controller works too.</li><li><strong>The first ten minutes:</strong> the opening plays in a lift shaft (hold Esc to skip it). A hologram marks your first find, a rubber duck about a metre down. When the hopper is full, walk back to the base and press G at the dump body. Sell, upgrade at the Fabricator, dig deeper.</li><li><strong>Good moments for a video:</strong> the first blast and its smoke; breaking into groundwater; a downpour turning the pit into a waterfall; glue, then the flamethrower; digging under yourself; the eclipse over the city; the Rebuild Lab putting a human together.</li><li><strong>Please don't spoil the ending</strong> (the finished human) in titles or thumbnails.</li><li><strong>Need a key, more footage or an answer?</strong> Write to <a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a>.</li></ul>
+<section class="band clay" id="about">
+<div class="wrap two">
+<div><h2>About the game</h2>
+<p>You play a little worker robot at the edge of a shiny robot city. Under the lawn lie layers of soil, clay and rock, and in them everything people left behind: rubber ducks, old phones, crypto wallets nobody can open, and now and then a piece of an actual human. Sell the junk, buy better tools, dig deeper, and bring the parts to the Rebuild Lab.</p>
+<p>The ground, the water and the smoke are all simulated. Walls crumble, rain floods the pit, and a blast in the wrong place can bury you.</p>
+<p>I started making REHUMAN for my son, and it grew into a full game. It's made by one person, a developer from Ukraine.</p>
+<p>Dmytro</p></div>
+<div><h2>Facts</h2>
+<dl><dt>Platform</dt><dd>Mac with Apple silicon or Intel, macOS 12 or later</dd>
+<dt>Release</dt><dd>December 2026, Mac App Store</dd>
+<dt>Price</dt><dd>$9.99. No ads, no in-app purchases, no tracking.</dd>
+<dt>Languages</dt><dd>English, German, French, Spanish, Brazilian Portuguese, Russian, Simplified Chinese</dd>
+<dt>Controls</dt><dd>keyboard and mouse, or a game controller</dd>
+<dt>Download size</dt><dd>1.1 GB</dd>
+<dt>Developer</dt><dd>Dmytro, a solo developer from Ukraine</dd>
+<dt>Contact</dt><dd><a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a></dd></dl></div>
+</div>
 </section>
-<section id="downloads">
-<h2>Downloads</h2>
-<ul><li><a href="presskit.zip">presskit.zip</a> — the 8 screenshots, the app icon and a fact sheet (16 MB)</li><li><a href="press/REHUMAN_preview.mp4">The trailer</a> — MP4, 1920 × 1080, 30 s (42 MB)</li><li><a href="press/REHUMAN_icon_1024.png">The app icon</a> — PNG, 1024 × 1024</li></ul>
+<section class="band rock" id="creators">
+<div class="wrap narrow"><h2>For videos and streams</h2>
+<p>Stream it, make videos and monetize them. All the music and sound come from the game's own code, so nothing in it can get claimed.</p>
+<p>To get going: hold Esc to skip the intro, then follow the hologram to the first find, a rubber duck about a metre down. When the hopper fills up, walk back to the base and press G at the dump body. WASD to move, click to dig, E to use things, Q for the radar.</p>
+<p>Please keep the ending out of titles and thumbnails. If you need a code, more footage or anything else, write to <a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a>.</p></div>
 </section>
-<footer><a href="index.html">Support</a> <a href="privacy.html">Privacy Policy</a>
-<a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a>
-<br>Last updated: December 2026 · © 2026 REHUMAN</footer>
+<section class="band crust" id="downloads">
+<div class="wrap"><h2>Downloads</h2>
+<ul class="downloads">
+<li><a class="button" href="presskit.zip">Download the press kit</a><span>ZIP: the 8 screenshots, the icon and a fact sheet, 16 MB</span></li>
+<li><a class="button" href="press/REHUMAN_preview.mp4" download>Download the trailer</a><span>MP4, 1920 × 1080, 30 seconds, 42 MB</span></li>
+<li><a class="button" href="press/REHUMAN_icon_1024.png" download>Download the icon</a><span>PNG, 1024 × 1024</span></li>
+</ul>
+<p>Questions, codes or more footage: <a href="mailto:dmytrobahrov@gmail.com">dmytrobahrov@gmail.com</a></p>
+<footer><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a><span>© 2026 REHUMAN</span></footer>
+</div>
+</section>
 </main>
 </body>
 </html>
