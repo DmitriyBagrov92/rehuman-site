@@ -1,6 +1,6 @@
 # REHUMAN — support, privacy and press
 
-The support page, the privacy policy (in seven languages) and the press kit of REHUMAN, a digging game for Mac.
+The support page, the privacy policy (in seven languages) and the press kit of REHUMAN, a digging game for iPhone, iPad and Mac.
 Static pages: no scripts, no external fonts, no trackers.
 
 - Support: https://dmitriybagrov92.github.io/rehuman-site/
